@@ -72,7 +72,7 @@ I'm interested in **Data Scientist, Machine Learning Engineer, Predictive Analyt
 ## 🌐 Socials
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/syedrhn0)
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:syedrhn0@gmail.com) 
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mailbyrehan@gmail.com) 
 
 ## 💻 Tech Stack
 
